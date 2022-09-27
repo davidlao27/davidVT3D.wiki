@@ -9,3 +9,9 @@ Opens a background color selection menu with basic chroma colors (green, blue, f
 
 ### [C] Lighting Colors Menu
 Opens a lighting color selection menu with: white (classic white lighting) and black (dark blue lighting)
+
+### [N] "Emote" slot 1
+Triggers "happy" animation (third URL from the FBX URLs menu)
+
+### [M] "Emote" slot 2
+Triggers "happy_talking" animation (fourth URL from the FBX URLs menu)
